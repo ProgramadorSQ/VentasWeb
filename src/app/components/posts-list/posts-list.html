@@ -1,0 +1,24 @@
+<section class="page">
+ <h1>Listado de publicaciones</h1>
+ <p class="intro">Datos obtenidos desde JSONPlaceholder.</p>
+ @if (loading) {
+ <p class="message">Cargando publicaciones...</p>
+ } @else if (errorMessage) {
+ <p class="error">{{ errorMessage }}</p>
+ } @else {
+ <p class="count">Total de publicaciones: {{ posts.length }}</p>
+ <div class="posts-grid">
+ @for (post of posts; track post.id) {
+ <article class="post-card">
+ <span class="post-id">Post #{{ post.id }}</span>
+ <h2>{{ post.title }}</h2>
+ <p>{{ post.body }}</p>
+ <small>Usuario: {{ post.userId }}</small>
+ </article>
+ } @empty {
+ <p>No hay publicaciones para mostrar.</p>
+ }
+ </div>
+ }
+</section>
+

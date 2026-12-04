@@ -1,0 +1,16 @@
+.home {
+ max-width: 900px;
+ margin: 70px auto;
+ padding: 30px;
+}
+.home p { color: #64748b; }
+.link-button {
+ display: inline-block;
+ margin-top: 16px;
+ padding: 12px 18px;
+ color: white;
+ background: #2563eb;
+ border-radius: 8px;
+ text-decoration: none;
+}
+.link-button:hover { background: #1d4ed8; }

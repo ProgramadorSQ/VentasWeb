@@ -1,0 +1,29 @@
+<main class="container">
+  <h1>Eliminar publicación (DELETE)</h1>
+  <p>Ingrese el ID de la publicación que desea eliminar.</p>
+
+  <form [formGroup]="deleteForm" (ngSubmit)="submitDelete()">
+    <label for="id">ID de publicación</label>
+    <input id="id" type="number" formControlName="id">
+    @if (deleteForm.controls.id.touched && deleteForm.controls.id.invalid) {
+      <small class="error">Ingrese un ID mayor que cero.</small>
+    }
+
+    <button type="submit" [disabled]="loading">
+      {{ loading ? 'Eliminando...' : 'Eliminar publicación' }}
+    </button>
+  </form>
+
+  @if (errorMessage) {
+    <p class="error">{{ errorMessage }}</p>
+  }
+
+  @if (deletedId !== null) {
+    <section class="result">
+      <h2>Publicación eliminada correctamente</h2>
+      <p>Se envió la solicitud DELETE para la publicación con ID: <strong>{{ deletedId }}</strong>.</p>
+    </section>
+  }
+
+  <a routerLink="/">Volver al inicio</a>
+</main>

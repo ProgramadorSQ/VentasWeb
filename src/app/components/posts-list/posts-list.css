@@ -1,0 +1,28 @@
+.page {
+ max-width: 1100px;
+ margin: 32px auto;
+ padding: 0 20px;
+ color: #1f2937;
+}
+.intro, .count { color: #64748b; }
+.posts-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+ gap: 16px;
+}
+.post-card {
+ background: #fff;
+ border: 1px solid #dbe3ee;
+ border-radius: 10px;
+ padding: 18px;
+ box-shadow: 0 2px 8px #0f172a0d;
+}
+.post-card h2 {
+ font-size: 18px;
+ text-transform: capitalize;
+}
+.post-id { color: #2563eb; font-weight: 700; }
+.post-card p { line-height: 1.5; color: #475569; }
+.post-card small { color: #64748b; }
+.message { color: #2563eb; }
+.error { color: #b91c1c; }
